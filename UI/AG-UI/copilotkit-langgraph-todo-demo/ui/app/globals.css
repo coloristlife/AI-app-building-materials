@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f7f7f8;
+  color: #1a1a1a;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.todo-card {
+  border: 1px solid #e2e2e6;
+  border-radius: 12px;
+  padding: 16px 20px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  margin-bottom: 12px;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.confirm-card {
+  border: 1px solid #f2b8b8;
+  background: #fff6f6;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.confirm-card button {
+  margin-right: 8px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.confirm-card .approve {
+  background: #d64545;
+  color: white;
+}
+
+.confirm-card .cancel {
+  background: #e2e2e6;
+}
+
+.loading-skeleton {
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: #eeeeef;
+  color: #888;
+  font-size: 14px;
+}

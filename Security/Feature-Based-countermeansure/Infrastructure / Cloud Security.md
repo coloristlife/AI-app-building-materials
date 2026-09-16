@@ -6,20 +6,6 @@ Here is the security review questionnaire for your Infrastructure and Cloud arch
 
 This questionnair might have some overlap with other features like data security, access control, network security etc. So hanlde the overlaps manually.
 
-### Cloud Architecture & Network Security
-
-- **Question:** How is network segmentation implemented within the cloud environment (e.g., VPCs, Vnets, subnets) to isolate public-facing workloads from backend services and databases?
-  - **Recommended Control:** Implement a strict multi-tier architecture using public and private subnets. Only load balancers, WAFs, or bastion hosts should reside in public subnets, while application servers and databases must reside in private subnets without direct inbound internet access (using NAT gateways for egress).
-  - **Associated Risk:** Without proper segmentation, a single compromised web server can be used to easily pivot and launch direct attacks against sensitive internal databases or management interfaces.
-
-- **Question:** Are ingress and egress traffic rules strictly defined using a "Default Deny" posture across all Security Groups, Network ACLs, and firewalls?
-  - **Recommended Control:** Enforce strict, granular firewall rules allowing only necessary ports/protocols between specific source and destination resources. Rule sets containing `0.0.0.0/0` (allow all) for administrative ports (e.g., SSH/22, RDP/3389) must be explicitly banned.
-  - **Associated Risk:** Overly permissive firewall rules expose cloud infrastructure to automated internet-wide scanning, brute-force attacks, and exploitation of known vulnerabilities.
-
-- **Question:** What edge protection mechanisms are in place to inspect incoming traffic and protect against volumetric and application-layer attacks?
-  - **Recommended Control:** Deploy a Web Application Firewall (WAF) and a dedicated DDoS mitigation service (e.g., AWS Shield, Cloudflare) at the network perimeter, configured with OWASP core rule sets and custom rate-limiting.
-  - **Associated Risk:** Infrastructure can be easily overwhelmed by DDoS attacks, or web workloads can be compromised via common application exploits (like SQLi or XSS) before the traffic even reaches the application layer.
-
 ### Cloud Identity & Access Management (IAM)
 
 - **Question:** Are cloud administrative permissions managed at an organizational level to prevent lateral movement between disparate environments (e.g., Dev, QA, Prod)?

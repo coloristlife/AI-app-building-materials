@@ -1,0 +1,1 @@
+https://github.com/LearningCircuit/local-deep-research

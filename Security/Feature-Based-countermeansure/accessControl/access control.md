@@ -24,7 +24,7 @@
   - **Associated Risk:** Over-privileged users or applications increase the blast radius of a potential compromise, allowing an attacker to move laterally or access sensitive data unnecessarily.
 
 - **Question:** Is a "Default Deny" posture applied to all access requests, firewall rules, and API endpoints?
-  - **Recommended Control:** Zero Trust architecture principles where access to any resource is implicitly denied unless explicitly explicitly authorized by a policy.
+  - **Recommended Control:** Zero Trust architecture principles where access to any resource is implicitly denied unless explicitly authorized by a policy.
   - **Associated Risk:** "Default Allow" configurations frequently result in misconfigurations where sensitive endpoints, internal services, or administrative ports are inadvertently exposed to the internet or unauthorized internal users.
   
 - **Question:** In the event of a failure within the authorization service or database (e.g., timeouts, service outages), does the system "fail closed" or "fail open"?

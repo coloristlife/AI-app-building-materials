@@ -1,10 +1,10 @@
 ### Machine-to-Machine (M2M) Authentication & Bootstrapping (P0)
-**Question**: How does an MCP client authenticate to vendor to retrieve its assigned API keys when API keys stored by vendor? Do you support attestation-based authentication (e.g., AWS IAM roles, Azure Managed Identity, or K8s Service Accounts) so that the  client can bootstrap its session without needing a long-lived, static 'Token' or 'Master Password' stored in its local environment?
+**Question**: How does a client authenticate to vendor to retrieve its assigned API keys when API keys stored by vendor? Do you support attestation-based authentication (e.g., AWS IAM roles, Azure Managed Identity, or K8s Service Accounts) so that the  client can bootstrap its session without needing a long-lived, static 'Token' or 'Master Password' stored in its local environment?
 
 - **Associated Risk**: The "Secret Zero" problem. If the client requires a static secret just to talk to the vendor, that secret becomes a high-value target. If stolen, an attacker can impersonate the machine and drain all secrets it has access to.
 
 ### Runtime Injection vs. Persistent Storage (p1)
-**Question**: Does the solution allow for dynamic injection of API keys directly into the MCP process memory at runtime (via SDK or CLI), ensuring that the credentials never touch the persistent disk, .env files, or the shell history of the host machine?
+**Question**: Does the solution allow for dynamic injection of API keys directly into the server's  process memory at runtime (via SDK or CLI), ensuring that the credentials never touch the persistent disk, .env files, or the shell history of the host machine?
 - **Associated Risk**: Static credentials stored in configuration files or environment variables are frequently leaked through logs, crash dumps, or unauthorized filesystem access. Runtime injection limits the "blast radius" to the life of the process.
 
 
