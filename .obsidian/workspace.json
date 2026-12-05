@@ -4,51 +4,95 @@
     "type": "split",
     "children": [
       {
-        "id": "0d70d597f32b88e6",
+        "id": "5e84514572325ec2",
         "type": "tabs",
         "children": [
           {
-            "id": "f59e830968bd08b5",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "附件/Snapzy_2026-09-12_11-26-28_563.png"
-              },
-              "icon": "lucide-image",
-              "title": "Snapzy_2026-09-12_11-26-28_563"
-            }
-          },
-          {
-            "id": "85930cdc898708d5",
+            "id": "780ce4f60689dba9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "股市/缠论/短线交易（二十）.md",
+                "file": "账户管理/股票/上海机场.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "短线交易（二十）"
+              "title": "上海机场"
             }
           },
           {
-            "id": "947f4ffa33540333",
+            "id": "05f63e4b1ca851cf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Security/Feature-Based-countermeansure/accessControl/KnowledgeBase/Decentralized RBAC in MCP gateway.md",
+                "file": "Evaluation/Demystifying evals for AI agents.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Decentralized RBAC in MCP gateway"
+              "title": "Demystifying evals for AI agents"
+            }
+          },
+          {
+            "id": "c52db9e22333da4c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/Telemetry.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Telemetry"
+            }
+          },
+          {
+            "id": "ea471ea081085ed5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evaluation/支持基于规则评估（Rubric-based Evaluation）的工具、框架与云平台解析.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "支持基于规则评估（Rubric-based Evaluation）的工具、框架与云平台解析"
+            }
+          },
+          {
+            "id": "42c9f206af646827",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/13 3.3 Capturing prompts, tool actions, and response paths.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "13 3.3 Capturing prompts, tool actions, and response paths"
+            }
+          },
+          {
+            "id": "e0b5899444fba8e4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -67,7 +111,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -82,12 +126,12 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "**",
-                "matchingCase": true,
+                "query": "https://www.youtube.com/watch?v=IiyBo-qLDeM",
+                "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
-                "sortOrder": "alphabetical"
+                "sortOrder": "alphabeticalReverse"
               },
               "icon": "lucide-search",
               "title": "搜索"
@@ -105,22 +149,12 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
-          },
-          {
-            "id": "0a0e70aaac140b96",
-            "type": "leaf",
-            "state": {
-              "type": "story-line-navigator",
-              "state": {},
-              "icon": "compass",
-              "title": "StoryLine navigator"
-            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 488.03515625
+    "width": 420.5859375
   },
   "right": {
     "id": "1b774b97f4e147db",
@@ -136,17 +170,17 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "App/Obsidian/属性.md",
-                "collapseAll": false,
+                "file": "SP/spin-up-ec2.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "反向链接"
             }
           },
           {
@@ -175,17 +209,21 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "Tags"
+              "title": "标签"
             }
           },
           {
             "id": "64f1969d02cf3727",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Agent/Agentic_Design_Pattern/Agentic_Design_Pattern_google/Pattern_10-Model-Context-Protocol.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Pattern_10-Model-Context-Protocol"
             }
           },
           {
@@ -194,10 +232,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Security/Feature-Based-countermeansure/accessControl/KnowledgeBase/Decentralized RBAC in MCP gateway.md",
+                "file": "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论.md",
                 "followCursor": false,
                 "showSearch": true,
-                "searchQuery": "least privilege enforced "
+                "searchQuery": ""
               },
               "icon": "lucide-list",
               "title": "大纲"
@@ -244,7 +282,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 372.51171875
+    "width": 362.046875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -257,61 +295,61 @@
       "bases:新建数据库": false,
       "omnisearch:Omnisearch": false,
       "callout-manager:Insert Callout": false,
-      "storyline:StoryLine projects": false,
       "code-space:打开 Code Space 主面板": false,
       "smart-connections:Smart Connections: Open random connection": false,
       "smart-connections:Smart Connections: Open connections view": false,
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "947f4ffa33540333",
+  "active": "e0b5899444fba8e4",
   "lastOpenFiles": [
-    "Security/Feature-Based-countermeansure/AI/Multi-client MCP Gateway.md",
-    "Security/Feature-Based-countermeansure/accessControl/KnowledgeBase/Decentralized RBAC in MCP gateway.md",
-    "Security/Feature-Based-countermeansure/accessControl/KnowledgeBase/Token Exchange For MCP gateway.md",
-    "Security/Feature-Based-countermeansure/accessControl/KnowledgeBase/Continuous Access Evaluation (CAE) of Microsoft Entra ID.md",
-    "Security/Feature-Based-countermeansure/AI/MCPServices.md",
-    "Security/Feature-Based-countermeansure/AI/未命名.md",
-    "Security/Feature-Based-countermeansure/accessControl/KnowledgeBase/Secretless\" Authentication.md",
-    "Security/Feature-Based-countermeansure/accessControl/TokenExchange.md",
-    "Security/Feature-Based-countermeansure/accessControl/Token & Session.md",
-    "个人工具设计/MemoryBuildUp/面向 Code Assistant (如 GitHub Copilot, Cursor, Claude 3.5 Sonnet 等) 的标准操作程序 (SOP).md",
-    "Memory/cognee/AI知识点总结.md",
-    "个人工具设计/MemoryBuildUp",
-    "股市/人性分析法/研究人性弱点的证券理论.md",
-    "股市/人性分析法/行为技术分析（Behavioral Technical Analysis）.md",
-    "股市/人性分析法/逆向投资理论（Contrarian Investing）.md",
-    "股市/人性分析法/逆向投资.md",
-    "股市/缠论/短线交易（二十）评论.md",
-    "股市/缠论/短线交易（二十）.md",
-    "股市/缠论/短线交易（二十）解析.md",
-    "股市/缠论/短线交易（二十一）解析.md",
-    "股市/缠论/短线交易（二十一）- 原稿.md",
-    "股市/缠论/规则/短线交易（二十一）.md",
-    "个人工具设计/股票预测/金融专用词/HFQ.md",
-    "个人工具设计/下载股票历史数据/股票数据来源.md",
-    "个人工具设计/下载股票历史数据/要求说明.md",
-    "个人工具设计/股票预测/金融专用词/QFQ.md",
-    "工具/投资金融/从技术指标到市场行为：如何验证“缩量回踩”和MACD零轴上方横盘的真正意义.md",
-    "个人工具设计/下载股票历史数据",
-    "Memory/hindsight",
-    "股市/缠论/规则",
-    "股市/人性分析法",
-    "附件/Snapzy_2026-09-12_11-26-28_563 1.png",
-    "附件/Snapzy_2026-09-12_11-26-28_563.png",
-    "附件/Snapzy_2026-09-12_11-26-28_563 2.png",
-    "附件/Snapzy_2026-09-12_11-26-28_563 4.png",
-    "附件/Snapzy_2026-09-12_11-26-28_563 3.png",
-    "附件/Snapzy_2026-09-12_11-12-14_267.png",
-    "附件/Snapzy_2026-09-12_11-11-49_658.png",
-    "股市/缠论",
-    "股市",
-    "Memory/cognee",
-    "Security/Feature-Based-countermeansure/network-KnowledgeBase",
-    "NovelWriter/素材",
-    "附件/Pasted image 20260907210509.png",
-    "附件/Pasted image 20260906162511.png",
-    "附件/Pasted image 20260906162448.png",
+    "附件/Pasted image 20261204191026.png",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/16 决策解构与依赖图设计：从臃肿提问到生产级决策图谱.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/15  读懂 Jev 的返回结果：概率、置信度、模糊性与不确定性的业务价值.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/13 掌握 Jev 的三大核心决策原语 Noul、Choice 与 Score 的底层逻辑与选型指南.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/9 快速上手 TypeSafe 平台：账号注册、控制台初探与 API 密钥安全配置实操.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/7 拆解黑盒 - 状态、提问、类型化决策与 RLCD 校准训练全景剖析.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/6 拒绝二选一：构建“系统一（Jev）+ 系统二（LLM）”的混合 AI 协同架构.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/5 我们真的需要新技术吗？Jev 与规则、机器学习、向量嵌入及大模型的深度横向对比.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/4 四步极简心智模型：一眼看清 Jev 在软件架构中的核心定位.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/3 告别抽象, Jev 究竟能用来构建什么？实战应用场景全景解析.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/2 彻底搞懂 Jev：什么是“系统一 AI”与面向软件的结构化决策模型？.md",
+    "video-maker/视觉的引力/电影题材  网上资源.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI",
+    "video-maker/视觉的引力/Genery.io 介绍.md",
+    "video-maker/视觉的引力/灯光、色调与情绪对照手册.md",
+    "video-maker/视觉的引力/掌控视线与情绪的艺术：解析电影导演与摄影师的 7 大构图工具 （字幕）.md",
+    "video-maker/视觉的引力/掌控视线与情绪的艺术：解析电影导演与摄影师的 7 大构图工具.md",
+    "video-maker/视觉的引力/电影摄影布光基础全解：从物理法则、专业术语到片场核心器材.md",
+    "Evaluation/DeepEval/G-Eval/Jev for Evals：反语言的大模型裁判（The Anti-Language, Language-Model-as-a-Judge）.md",
+    "video-maker/视觉的引力",
+    "Evaluation/Demystifying evals for AI agents.md",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/13 3.3 Capturing prompts, tool actions, and response paths.md",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/13 3.3+-+Capturing+prompts,+tool+actions,+and+response+paths.pdf",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/12 3.2 Logs, traces, metrics, and event streams.md",
+    "附件/Pasted image 20261203112158.png",
+    "Evaluation/支持基于规则评估（Rubric-based Evaluation）的工具、框架与云平台解析.md",
+    "video-maker/案例分析/如何使用 Seedance 2.5 制作逼真的 AI 短片：全方位指南/使用claude 的提示词分解 - 视频.md",
+    "video-maker/案例分析/如何使用 Seedance 2.5 制作逼真的 AI 短片：全方位指南/使用claude 的提示词分解 - 地点图片.md",
+    "video-maker/案例分析/如何使用 Seedance 2.5 制作逼真的 AI 短片：全方位指南/使用claude 的提示词分解 - 人物图片.md",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/11 3.1+-+What+to+observe+across+the+AI+agent+lifecycle.pdf",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/12 3.2+-+Logs,+traces,+metrics,+and+event+streams.pdf",
+    "附件/Pasted image 20261202135338.png",
+    "附件/Pasted image 20261202134851.png",
+    "附件/Pasted image 20261202134755.png",
+    "附件/Pasted image 20261202134743.png",
+    "附件/Pasted image 20261202134734.png",
+    "Evaluation/langsmith",
+    "Evaluation/Inspect AI/solvers",
+    "附件/Pasted image 20261201223146.png",
+    "附件/Pasted image 20261201222346.png",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/10 2.5+-+Data+governance+and+tenant+isolation.pdf",
+    "附件/Pasted image 20261201204925.png",
+    "附件/Pasted image 20261201204917.png",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/9 2.4+-+Least+privilege+and+access+control+for+agents.pdf",
+    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/2.4+-+Least+privilege+and+access+control+for+agents.pdf",
+    "video-maker/技术/通俗版本/AI内容生成/未命名.canvas",
     "未命名.canvas"
   ]
 }

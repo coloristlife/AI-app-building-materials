@@ -1,0 +1,1 @@
+**Brain Trust** 和 **Judgment Labs** 就是专门用来帮企业“给 AI 的表现打分、做质量检测”的专业软件平台。

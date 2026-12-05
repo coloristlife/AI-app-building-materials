@@ -1,0 +1,4 @@
+https://github.com/kyegomez/OpenMythos
+
+Claude Mythos（以及相关的 Mythos Scanning 能力）是 Anthropic 公司开发的**专有闭源前沿 AI 模型和商业服务**[[1](https://www.google.com/url?sa=E&q=https%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQG6CeV-QeZBqZN-n1hNts41R1QvVae768Hl9REsPXYKKYDe9uljkCQLE4I8dH3OLjx_uF9r26GFpMiwcFkrQ2a0CThqyv1Imb55ddrDTf0ylO9bqCWJ-ivFgA%3D%3D)][[2](https://www.google.com/url?sa=E&q=https%3A%2F%2Fvertexaisearch.cloud.google.com%2Fgrounding-api-redirect%2FAUZIYQGUQ3ZN3uUJgJv1r1M111sh05l1uRYs2P1MZl2IQ6rnfuB-wXcjm43N69VDqvme6nmo_axhtWQHxDqC-DArErgBSaiEhKxShIVq1dC3P5pHX40gn9rRDaSCLVuyTc3Iv65g)]。
+虽然开源社区（如 GitHub 上的一些项目，例如 OpenMythos）出现过根据研究文献进行的**理论架构复现**或开源替代模型尝试，但那并非 Anthropic 官方的 Mythos 模型

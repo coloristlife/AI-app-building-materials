@@ -17,9 +17,22 @@
 *   **Question:** How is membership to the security groups (which map to critical App Roles like `mcp.tanium.admin`) managed and monitored?
     *   **Associated Risk:** **Privilege Escalation via Identity Provider.** If an attacker compromises the Entra ID directory or a Helpdesk account, they could add themselves to the Tanium Admin security group. Because the downstream MCP servers implicitly trust the `roles[]` claim, this grants immediate, silent administrative access to private internal tools.
     *   **Recommended Control:** Implement **Privileged Identity Management (PIM)** for all critical security groups. Require Just-In-Time (JIT) access, mandatory MFA for activation, and enforce regular Access Reviews by business owners.
+
 *   **Question:** What is the lifespan of the exchanged OBO user token, and is there a mechanism for immediate revocation?
     *   **Associated Risk:** **Token Theft & Time-of-Check to Time-of-Use (TOCTOU).** If an exchanged token lives for an hour, and a user is terminated or their machine is compromised, the token remains valid at the downstream MCP servers because they only perform local validation without calling back to Entra ID.
     *   **Recommended Control:** Configure the OBO token lifetime to be extremely short (e.g., 5-10 minutes). Implement Continuous Access Evaluation (CAE) if supported by the client/gateway, or implement an internal token blocklist (Redis cache) that the MCP servers check before fulfilling requests.
+
+-   **Question:** How does the MCP Gateway validate and enforce granular authorization for incoming requests to ensure users and autonomous agents can only access the specific downstream MCP servers and functions they are entitled to?
+
+	- **Associated Risk:** **High.** If the gateway only checks for _authentication_ (who you are) but has weak _authorization_ (what you are allowed to do) and , an attacker or compromised agent could authenticate with a basic read-only token but successfully execute administrative commands (like mcp.tanium.admin functions) if the backend servers might also blindly trust the gateway and execute the command. This leads to unauthorized data access and system compromise.
+
+	- **Recommended Control:** The Gateway must validate specific claims, scopes, and App Roles embedded in the Entra ID OBO token on _every single API call_. Implement a strict Role-Based Access Control (RBAC) model at the gateway routing layer, dropping any requests where the token's authorized scopes do not match the requested endpoint's required permissions.
+
+- **Question:** Are memberships to the underlying Entra ID security groups that map to critical MCP Gateway App Roles subject to automated entitlement recertification at least every 180 days?
+
+	- **Associated Risk:** **Medium.** Without regular recertification, environments suffer from "privilege creep." Employees change projects or departments (Movers) but retain their old administrative access because no one remembered to remove them. If that employee's account is later compromised, the attacker gains access to systems the employee no longer even works on.
+
+	- **Recommended Control:** Utilize Microsoft Entra ID Access Reviews (often bundled with Privileged Identity Management / PIM). Configure an automated recertification campaign to run every 180 days (or more frequently for highly privileged roles like mcp.tanium.admin). The workflow should require the designated business owner to explicitly approve continued access, and be configured to **auto-revoke** access if the reviewer fails to respond by the deadline.
 
 ### Component 3: Amazon Bedrock AgentCore Gateway
 **Features:** Public endpoint, validates inbound token (issuer, audience, signature, expiry), authenticates caller, OBO exchange using AgentCore App Reg client ID + secret/cert, path-based routing, forwards token unchanged.

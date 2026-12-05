@@ -9,6 +9,7 @@ Owner	yani.dong@spglobal.com
 APPID	CloudSecurityPOc  
 MaintenanceWindow	Thu-22:00-UTC  
 Environment	POC  
+Name yani-poc
 
 ## AMI 
 
@@ -62,6 +63,9 @@ IMDSv2 : Required   (i.e. Metadata version V2 only)
 Termination protection: Enabled
 
 Enable public IP
+
+aws sts decode-authorization-message  --encoded-message "the content of decoded message"
+
 
 
 

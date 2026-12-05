@@ -1,10 +1,6 @@
 views:
   - type: table
-    name: 表格
-    order:
-      - file.name
-      - file.ctime
-      - file.mtime
+    name: 视图
     sort:
-      - property: file.mtime
+      - property: file.ctime
         direction: DESC

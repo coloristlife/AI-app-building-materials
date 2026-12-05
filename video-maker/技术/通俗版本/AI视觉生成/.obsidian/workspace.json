@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "44ed9a74146c4507",
+    "type": "split",
+    "children": [
+      {
+        "id": "7065423a7a812c2b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae2a46567b607c3b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1 从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1 从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2a87c479c2e9fa38",
+    "type": "split",
+    "children": [
+      {
+        "id": "0d5ba77e8c7da0da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "197123e56e8841b3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c5e665a67cd23cef",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "58d2d858bbc51235",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2782482e0244a772",
+    "type": "split",
+    "children": [
+      {
+        "id": "c90a1dfbbcac6c0e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24ec30b08ec1b88d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1 从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "ebee37fd6ead9564",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1 从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "1ddf1baca2e5f1be",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4e0b107134d5b1fa",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "d47ad4396a97cf4a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1 从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "ae2a46567b607c3b",
+  "lastOpenFiles": [
+    "电影摄影机/电影摄影机运动技巧全指南：用镜头语言讲述动人故事-3.md",
+    "电影摄影机/电影摄影机运动技巧全指南：用镜头语言讲述动人故事-2.md",
+    "电影摄影机/电影摄影机运动技巧全指南：用镜头语言讲述动人故事-1.md",
+    "电影摄影机",
+    "附件/Pasted image 20261111223530.png",
+    "附件/Pasted image 20261111222437.png",
+    "附件/Pasted image 20261111222258.png",
+    "2 AI 绘画背后的秘密：有了“极速缆车”，为什么还要保留“步行小路”？.md",
+    "未命名.base",
+    "2026-11-11.md",
+    "未命名.canvas",
+    "1 从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）.md",
+    "附件/Pasted image 20261111214652.png",
+    "附件/Pasted image 20261111214647.png",
+    "从纯噪声到逼真视频：AI视频生成背后的物理学与扩散模型揭秘（通俗）.md",
+    "AI 绘画背后的秘密：有了“极速缆车”，为什么还要保留“步行小路”？.md",
+    "未命名.md",
+    "附件/Pasted image 20261111193807.png",
+    "附件/Pasted image 20261111193745.png",
+    "附件/Pasted image 20261111193640.png",
+    "附件/Pasted image 20261111193525.png",
+    "附件/Pasted image 20261111193427.png",
+    "附件",
+    "欢迎.md"
+  ]
+}
