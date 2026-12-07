@@ -1,0 +1,18 @@
+QUICK TASK
+
+Give me three short English titles
+for a beginner Python lesson.
+
+
+STRUCTURED TASK
+
+Create a beginner-friendly module introduction.
+Cover three concepts, add one activity,
+and conclude with a recap.
+
+
+COMPLEX TASK
+
+Review an offline-first education platform.
+Compare sync strategies, idempotency,
+failure modes and technical trade-offs.

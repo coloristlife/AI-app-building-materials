@@ -1,0 +1,4 @@
+SYNTHETIC FIXTURE DATA
+These files were produced with simulated responses and simulated costs.
+They are not measurements of Jev, Claude Code, or any model.
+Do not report the percentages as savings or as evidence about quality, latency, or cost.

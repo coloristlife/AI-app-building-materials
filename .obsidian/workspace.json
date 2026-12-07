@@ -83,12 +83,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论.md",
+                "file": "RAG/RAG_Techniques/向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论"
+              "title": "向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）"
+            }
+          },
+          {
+            "id": "3917302a25bda7eb",
+            "type": "leaf",
+            "state": {
+              "type": "code-space-view",
+              "state": {
+                "file": "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/26 JEV-M08-L26-composite-scoring-combining-multiple-jev-signals/composite-scoring.py"
+              },
+              "icon": "lucide-file",
+              "title": "composite-scoring.py"
             }
           }
         ],
@@ -232,7 +244,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论.md",
+                "file": "RAG/RAG_Techniques/向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -276,13 +288,23 @@
               "icon": "smart-connections",
               "title": "Connections"
             }
+          },
+          {
+            "id": "85b5138ea096e4d5",
+            "type": "leaf",
+            "state": {
+              "type": "code-space-outline",
+              "state": {},
+              "icon": "code",
+              "title": "代码大纲"
+            }
           }
         ],
         "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 362.046875
+    "width": 348.3515625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -303,52 +325,52 @@
   },
   "active": "e0b5899444fba8e4",
   "lastOpenFiles": [
-    "附件/Pasted image 20261204191026.png",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/16 决策解构与依赖图设计：从臃肿提问到生产级决策图谱.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/17 决策工程学实战：从“能跑就行”到“精准设计”的调优方法论.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/15  读懂 Jev 的返回结果：概率、置信度、模糊性与不确定性的业务价值.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/13 掌握 Jev 的三大核心决策原语 Noul、Choice 与 Score 的底层逻辑与选型指南.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/9 快速上手 TypeSafe 平台：账号注册、控制台初探与 API 密钥安全配置实操.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/7 拆解黑盒 - 状态、提问、类型化决策与 RLCD 校准训练全景剖析.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/6 拒绝二选一：构建“系统一（Jev）+ 系统二（LLM）”的混合 AI 协同架构.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/5 我们真的需要新技术吗？Jev 与规则、机器学习、向量嵌入及大模型的深度横向对比.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/4 四步极简心智模型：一眼看清 Jev 在软件架构中的核心定位.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/3 告别抽象, Jev 究竟能用来构建什么？实战应用场景全景解析.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/2 彻底搞懂 Jev：什么是“系统一 AI”与面向软件的结构化决策模型？.md",
-    "video-maker/视觉的引力/电影题材  网上资源.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI",
-    "video-maker/视觉的引力/Genery.io 介绍.md",
-    "video-maker/视觉的引力/灯光、色调与情绪对照手册.md",
-    "video-maker/视觉的引力/掌控视线与情绪的艺术：解析电影导演与摄影师的 7 大构图工具 （字幕）.md",
-    "video-maker/视觉的引力/掌控视线与情绪的艺术：解析电影导演与摄影师的 7 大构图工具.md",
-    "video-maker/视觉的引力/电影摄影布光基础全解：从物理法则、专业术语到片场核心器材.md",
-    "Evaluation/DeepEval/G-Eval/Jev for Evals：反语言的大模型裁判（The Anti-Language, Language-Model-as-a-Judge）.md",
-    "video-maker/视觉的引力",
-    "Evaluation/Demystifying evals for AI agents.md",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/13 3.3 Capturing prompts, tool actions, and response paths.md",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/13 3.3+-+Capturing+prompts,+tool+actions,+and+response+paths.pdf",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/12 3.2 Logs, traces, metrics, and event streams.md",
-    "附件/Pasted image 20261203112158.png",
-    "Evaluation/支持基于规则评估（Rubric-based Evaluation）的工具、框架与云平台解析.md",
-    "video-maker/案例分析/如何使用 Seedance 2.5 制作逼真的 AI 短片：全方位指南/使用claude 的提示词分解 - 视频.md",
-    "video-maker/案例分析/如何使用 Seedance 2.5 制作逼真的 AI 短片：全方位指南/使用claude 的提示词分解 - 地点图片.md",
-    "video-maker/案例分析/如何使用 Seedance 2.5 制作逼真的 AI 短片：全方位指南/使用claude 的提示词分解 - 人物图片.md",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/11 3.1+-+What+to+observe+across+the+AI+agent+lifecycle.pdf",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/12 3.2+-+Logs,+traces,+metrics,+and+event+streams.pdf",
-    "附件/Pasted image 20261202135338.png",
-    "附件/Pasted image 20261202134851.png",
-    "附件/Pasted image 20261202134755.png",
-    "附件/Pasted image 20261202134743.png",
-    "附件/Pasted image 20261202134734.png",
-    "Evaluation/langsmith",
-    "Evaluation/Inspect AI/solvers",
-    "附件/Pasted image 20261201223146.png",
-    "附件/Pasted image 20261201222346.png",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/10 2.5+-+Data+governance+and+tenant+isolation.pdf",
-    "附件/Pasted image 20261201204925.png",
-    "附件/Pasted image 20261201204917.png",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/9 2.4+-+Least+privilege+and+access+control+for+agents.pdf",
-    "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/2.4+-+Least+privilege+and+access+control+for+agents.pdf",
+    "RAG/RAG_Techniques/处理超大规模向量集：RAM、SSD 与 HDD 的存储权衡与性能解析.md",
+    "RAG/RAG_Techniques/向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）.md",
+    "RAG/RAG_Techniques/RAG_Techniques.md",
+    "RAG/RAG_Techniques/赋能AI智能体：11种RAG（检索增强生成）策略全面解析与组合指南.md",
+    "RAG/RAG_Techniques/向量检索.md",
+    "RAG/RAG_Techniques/向量检索 - Vector Quantization 和 Product Quantization.md",
+    "RAG/RAG_Techniques/向量检索 - ANN， IVF，HNSW， PQ.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/0 不是所有事都要找聊天机器人：一文看懂“快判断型 AI”Jev.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 量化基准评测-级联路由架构真的比“无脑全用最强大模型”更划算吗？.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/quick_r1_baseline.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/quick_r1_cascade.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C04.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/balanced_r1_baseline.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/summary.json",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/deep_r1_cascade.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/deep_r1_baseline.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/balanced_r1_cascade.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C03.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C02.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C06.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C05.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C01.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/runs.jsonl",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/metrics.csv",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/report.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_review.csv",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/SYNTHETIC_DATA_NOT_REAL.txt",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/quality_cost_latency.py",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/README.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C06.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C05.md",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C04.md",
+    "附件/Pasted image 20261205113807.png",
+    "附件/Pasted image 20261205113804.png",
+    "附件/Pasted image 20261205113405.png",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/22 JEV-M07-L22-working-with-images-in-jev/images/car-no-damage-ready.jpg",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/22 JEV-M07-L22-working-with-images-in-jev/images/scratch-reference-ready.jpg",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/22 JEV-M07-L22-working-with-images-in-jev/images/car-damage-ready.jpg",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M07-L22-working-with-images-in-jev/images/car-damage-ready.jpg",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M07-L22-working-with-images-in-jev/images/scratch-reference-ready.jpg",
+    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M07-L22-working-with-images-in-jev/images/car-no-damage-ready.jpg",
+    "附件/Snapzy_2026-12-04_22-41-03_154.png",
     "video-maker/技术/通俗版本/AI内容生成/未命名.canvas",
     "未命名.canvas"
   ]

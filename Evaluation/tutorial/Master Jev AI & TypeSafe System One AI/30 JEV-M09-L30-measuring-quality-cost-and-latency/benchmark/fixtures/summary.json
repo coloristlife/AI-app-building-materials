@@ -1,0 +1,37 @@
+{
+  "n_rows": 6,
+  "cost_change_percent": -34.32429906542056,
+  "regeneration_rate": 0.3333333333333333,
+  "escalation_rate": 0.0,
+  "human_review_rate": 0.0,
+  "strategies": {
+    "baseline": {
+      "runs": 3,
+      "quality_pass_count": 2,
+      "quality_audited": 3,
+      "mean_production_latency_ms": 0,
+      "median_production_latency_ms": 0,
+      "production_cost_complete": true,
+      "sum_production_total_usd_estimated": 0.107,
+      "generation_calls": 3,
+      "production_jev_calls": 0,
+      "regenerations": 0,
+      "escalations": 0,
+      "human_review": 0
+    },
+    "cascade": {
+      "runs": 3,
+      "quality_pass_count": 3,
+      "quality_audited": 3,
+      "mean_production_latency_ms": 0,
+      "median_production_latency_ms": 0,
+      "production_cost_complete": true,
+      "sum_production_total_usd_estimated": 0.070273,
+      "generation_calls": 4,
+      "production_jev_calls": 7,
+      "regenerations": 1,
+      "escalations": 0,
+      "human_review": 0
+    }
+  }
+}

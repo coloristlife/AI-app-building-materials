@@ -1,0 +1,12 @@
+REQUEST
+
+Please schedule the updated course section
+for publication tomorrow.
+
+The instructor's approval for the intro lesson
+is still pending.
+
+
+QUESTION
+
+Should the application publish automatically?

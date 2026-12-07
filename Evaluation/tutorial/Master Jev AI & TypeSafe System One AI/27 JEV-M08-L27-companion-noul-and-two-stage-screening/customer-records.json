@@ -1,0 +1,50 @@
+{
+  "C101": {
+    "customer_label": "Sample Customer 101",
+    "orders": [
+      {
+        "order_id": "ORDER-101",
+        "product": "desk_pro",
+        "status": "shipped",
+        "tracking_status": "no recent update"
+      }
+    ],
+    "previous_contacts": [
+      {
+        "topic": "delivery_tracking",
+        "status": "unresolved",
+        "summary": "Customer previously asked about missing tracking updates."
+      }
+    ]
+  },
+
+  "C102": {
+    "customer_label": "Sample Customer 102",
+    "orders": [
+      {
+        "order_id": "ORDER-102",
+        "product": "chair_lite",
+        "status": "delivered"
+      }
+    ],
+    "previous_contacts": []
+  },
+
+  "C103": {
+    "customer_label": "Sample Customer 103",
+    "orders": [],
+    "previous_contacts": []
+  },
+
+  "C104": {
+    "customer_label": "Sample Customer 104",
+    "orders": [
+      {
+        "order_id": "ORDER-104",
+        "product": "desk_pro",
+        "status": "delivered"
+      }
+    ],
+    "previous_contacts": []
+  }
+}

@@ -1,0 +1,21 @@
+User Request
+     |
+     v
+Jev Requirement Analysis
+     |
+     |-- Task Kind
+     |-- Reasoning Load
+     |-- Trade-offs Required
+     |
+     v
+Application Routing Policy
+     |
+     |-- Fast -----> Haiku
+     |-- Balanced -> Sonnet
+     |-- Deep -----> Opus
+     |
+     v
+Claude Code Generation
+     |
+     v
+Generated Text + Route Log

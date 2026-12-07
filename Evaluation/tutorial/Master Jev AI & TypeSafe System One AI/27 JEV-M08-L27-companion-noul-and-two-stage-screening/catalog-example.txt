@@ -1,0 +1,19 @@
+CUSTOMER MESSAGE
+
+My desk lamp stopped working after two weeks.
+Can you help me replace it?
+
+
+OUR PRODUCT CATALOG
+
+Desk Pro
+Chair Lite
+Monitor Arm
+
+
+EXAMPLE OUTPUT (illustrative only, not a run of this code)
+
+Choice: desk_pro
+Top probability: 0.96
+
+But we do not sell desk lamps.
