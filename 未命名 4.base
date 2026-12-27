@@ -1,0 +1,6 @@
+views:
+  - type: table
+    name: 视图
+    sort:
+      - property: file.mtime
+        direction: DESC

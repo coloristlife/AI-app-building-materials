@@ -1,0 +1,1 @@
+https://www.zingg.ai/post/top-10-open-source-entity-resolution-tools-2026

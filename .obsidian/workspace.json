@@ -36,75 +36,41 @@
             }
           },
           {
-            "id": "c52db9e22333da4c",
+            "id": "52826f7aebea3aa4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/Telemetry.md",
+                "file": "LLM_algorithm/tutorial/VectorEmbedding/1 深入向量本身：理解向量嵌入、高维空间与语义几何.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Telemetry"
+              "title": "1 深入向量本身：理解向量嵌入、高维空间与语义几何"
             }
           },
           {
-            "id": "ea471ea081085ed5",
+            "id": "ab633249c530d8df",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Evaluation/支持基于规则评估（Rubric-based Evaluation）的工具、框架与云平台解析.md",
+                "file": "Agent/coding Agent/BMAD 与 GSD 对比.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "支持基于规则评估（Rubric-based Evaluation）的工具、框架与云平台解析"
-            }
-          },
-          {
-            "id": "42c9f206af646827",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Evaluation/tutorial/Identity, policy-as-code, OpenTelemetry tracing, compliance mapping, and safe deployment for autonomous LLM-based agents/13 3.3 Capturing prompts, tool actions, and response paths.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "13 3.3 Capturing prompts, tool actions, and response paths"
-            }
-          },
-          {
-            "id": "e0b5899444fba8e4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RAG/RAG_Techniques/向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）"
-            }
-          },
-          {
-            "id": "3917302a25bda7eb",
-            "type": "leaf",
-            "state": {
-              "type": "code-space-view",
-              "state": {
-                "file": "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/26 JEV-M08-L26-composite-scoring-combining-multiple-jev-signals/composite-scoring.py"
-              },
-              "icon": "lucide-file",
-              "title": "composite-scoring.py"
+              "title": "BMAD 与 GSD 对比"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -124,7 +90,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "byModifiedTime",
-                "autoReveal": true,
+                "autoReveal": false,
                 "showSearch": true,
                 "searchQuery": ""
               },
@@ -138,7 +104,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "https://www.youtube.com/watch?v=IiyBo-qLDeM",
+                "query": "Betweenness",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -182,7 +148,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "SP/spin-up-ec2.md",
+                "file": "LLM_algorithm/tutorial/VectorEmbedding/1 深入向量本身：理解向量嵌入、高维空间与语义几何.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -244,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "RAG/RAG_Techniques/向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）.md",
+                "file": "LLM_algorithm/tutorial/VectorEmbedding/1 深入向量本身：理解向量嵌入、高维空间与语义几何.md",
                 "followCursor": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -323,54 +289,54 @@
       "smart-connections:Toggle Footer Connections": false
     }
   },
-  "active": "e0b5899444fba8e4",
+  "active": "52826f7aebea3aa4",
   "lastOpenFiles": [
-    "RAG/RAG_Techniques/处理超大规模向量集：RAM、SSD 与 HDD 的存储权衡与性能解析.md",
-    "RAG/RAG_Techniques/向量数据库选型指南-为你的 RAG 系统做好最关键的结构性决策（含通俗详解版）.md",
-    "RAG/RAG_Techniques/RAG_Techniques.md",
-    "RAG/RAG_Techniques/赋能AI智能体：11种RAG（检索增强生成）策略全面解析与组合指南.md",
-    "RAG/RAG_Techniques/向量检索.md",
-    "RAG/RAG_Techniques/向量检索 - Vector Quantization 和 Product Quantization.md",
-    "RAG/RAG_Techniques/向量检索 - ANN， IVF，HNSW， PQ.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/0 不是所有事都要找聊天机器人：一文看懂“快判断型 AI”Jev.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 量化基准评测-级联路由架构真的比“无脑全用最强大模型”更划算吗？.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/quick_r1_baseline.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/quick_r1_cascade.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C04.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/balanced_r1_baseline.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/summary.json",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/deep_r1_cascade.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/deep_r1_baseline.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates/balanced_r1_cascade.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C03.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C02.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C06.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C05.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C01.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/runs.jsonl",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/metrics.csv",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/report.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/candidates",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_review.csv",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/SYNTHETIC_DATA_NOT_REAL.txt",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/quality_cost_latency.py",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/README.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/30 JEV-M09-L30-measuring-quality-cost-and-latency/benchmark",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C06.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C05.md",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M09-L30-measuring-quality-cost-and-latency/benchmark/fixtures/blind_candidates/C04.md",
-    "附件/Pasted image 20261205113807.png",
-    "附件/Pasted image 20261205113804.png",
-    "附件/Pasted image 20261205113405.png",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/22 JEV-M07-L22-working-with-images-in-jev/images/car-no-damage-ready.jpg",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/22 JEV-M07-L22-working-with-images-in-jev/images/scratch-reference-ready.jpg",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/22 JEV-M07-L22-working-with-images-in-jev/images/car-damage-ready.jpg",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M07-L22-working-with-images-in-jev/images/car-damage-ready.jpg",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M07-L22-working-with-images-in-jev/images/scratch-reference-ready.jpg",
-    "Evaluation/tutorial/Master Jev AI & TypeSafe System One AI/JEV-M07-L22-working-with-images-in-jev/images/car-no-damage-ready.jpg",
-    "附件/Snapzy_2026-12-04_22-41-03_154.png",
+    "Agent/coding Agent/BMAD 与 GSD 对比.md",
+    "Agent/Skills/codingAgentSkills/mattpocock skills.md",
+    "Agent/coding Agent/规格生成代码”的迷思.md",
+    "Agent/Skills/codingAgentSkills/agent-skills.md",
+    "Agent/Skills/codingAgentSkills/superpowers.md",
+    "Agent/Skills/codingAgentSkills/未命名",
+    "Agent/Skills/codingAgentSkills/caveman.md",
+    "Agent/Skills/codingAgentSkills/ECC.md",
+    "Agent/Skills/codingAgentSkills/graphify.md",
+    "Agent/Skills/Agent Skills/Agent Skills.md",
+    "Agent/Skills/codingAgentSkills",
+    "Agent/Skills/Agent Skills/Skill from AgentSkill Specification.md",
+    "Agent/Agentic_Design_Pattern/Top 6 AI Agent Design Patterns.md",
+    "附件/Pasted image 20261226171203.png",
+    "LLM_algorithm/tutorial/VectorEmbedding/1 深入向量本身：理解向量嵌入、高维空间与语义几何.md",
+    "LLM_algorithm/tutorial/VectorEmbedding/readme.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/18 具体算法函数.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/33 8.4 生产级知识图谱监控与运维-性能调优、生产就绪检查清单、六大避坑指南与企业级参考架构.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/33 Maintain and evolve graph knowledge.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/37  9.4 综合实战生产就绪与全课终章-五层参考架构、16 项通关清单与知识图谱进阶之路.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/36 9.2 综合实战智能层开发-四大 Cypher 与 GDS 发现查询及 LangChain + Claude GraphRAG 助手.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/35 9.1 综合实战设计与构建-模式约束锁死、LOAD CSV 拆分加载与六步幂等流水线.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/34 综合实战项目启动-BioInsight 医药研发场景拆解、成功标准与六节点领域模型设计.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/32 8.3 生产级知识图谱治理实战-图内数据血缘、本体即代码与自动化质量防线.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/30 8.1 生产级知识图谱部署指南-自托管 vs Neo4j Aura、容量规划与因果集群高可用架构.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/29 7.4 跨行业经验总结.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/28  7.3 IT 与企业架构中的知识图谱-图原生 CMDB、故障根因分析与 IT 支持自动化实战.md",
+    "RAG/tutorial/knowledge-graphs-for-enterprise-ai-a-practical-guide/27 7.2 金融行业中的知识图谱-投资风险分析、反欺诈网络拓扑与内幕交易检测实战.md",
+    "RAG/GraphRag/介数中心性.md",
+    "RAG/GraphRag",
+    "附件/Pasted image 20261225194348.png",
+    "附件/Pasted image 20261225194345.png",
+    "附件/Pasted image 20261225194219.png",
+    "附件/Pasted image 20261225193822.png",
+    "附件/Pasted image 20261225162417.png",
+    "附件/Pasted image 20261225162355.png",
+    "附件/Pasted image 20261225162218.png",
+    "附件/Pasted image 20261223192638.png",
+    "LLM_algorithm/Nearest Neighbor",
+    "LLM_algorithm/人工神经网络",
+    "LLM_algorithm/信息抽取（Information Extraction）/blogs",
+    "LLM_algorithm/信息抽取（Information Extraction）/tools",
+    "附件/Pasted image 20261218220348.png",
+    "LLM_algorithm/信息抽取（Information Extraction）",
+    "RAG/RAG_Techniques/Data_Injection/doc-parsing",
+    "RAG/RAG_Techniques/Data_Injection/chunking",
     "video-maker/技术/通俗版本/AI内容生成/未命名.canvas",
     "未命名.canvas"
   ]

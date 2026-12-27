@@ -1,0 +1,34 @@
+https://www.linkedin.com/feed/foryou/?contentTrackingId=62%2Bu2oRKSM%2BULX%2Bd9GHnMg%3D%3D&viewName=premium-nav-upsell-text
+
+
+RAG & Retrieval:  
+
+→ A RAG answer is wrong even though the correct document exists. How do you debug it? ([**https://lnkd.in/d-CxdyUR**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd-CxdyUR&urlhash=SbJK&mt=o9t0R2YPwkjmdl_FBHchr4JCfdV2D8BzTH5KeIWJU-5eoyp8V4S3Gg3FUlNVdv3gXj4FkO8jopuMVd7nUtB32FlArd6oisaHsBNcyZVcfCwqkSMudq7Y0sNbRYMF3MXXNOqDRTj4enQHnbHzCFb1vmC1u-EXXa5So9qCL4qHITsA3DiqWQq9X_gSlO1xgok&isSdui=true))  
+→ How would you choose chunk size and overlap? ([**https://lnkd.in/di2emDTW**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fdi2emDTW&urlhash=K8K6&mt=31m_R6wFOez0aZKw-eFkjZjb1gO2-bHsiowHBDyZ0g34PVfhpzJp9DUKVqQ0KOXRdLWoHAVLW6Q0cZeer0UibxNeJW5mIkvz2_tQPnjpXvm8zOMZegKeTiyUHT6y4FI_8polCK1msC_w5T-SfGjaMINEHd3oIr-rnv-QxZ9e7y6DQAV5Ep6bI0UdoKJvmSo&isSdui=true))  
+→ When would you use hybrid search and reranking?  
+([**https://lnkd.in/d-Mrncn8**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd-Mrncn8&urlhash=FPGG&mt=96VS_9lIRdoV4j3vGBQfIJ0wmTdqd8rnCYTBgdVTj_hYMFDSwYAW_LRZeWI_xbCvdHe3MknenoLpfRkGY7ZclpzKLdemyc7hU_kPXHQE-fVbNlF4HbI1m3FGAvqfZzI4XDzXUyIepirrJZ3t_MmtFuo7VZge-aRMU0hwSWMBwz42WEsU78nQm-Zhh4rVKEY&isSdui=true))  
+  
+Agents  
+→ When would you use an agent instead of a deterministic workflow? ([**https://lnkd.in/d-CxdyUR**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd-CxdyUR&urlhash=SbJK&mt=d5Wmmea_PsoJGYpfxQ-KEsXWnxc7ni1LNtBYFS9_POx8navNzl3FeKaryyPLGMJNLXrvELlW74UNF2Xs-UXytruPkJDG7jcTyUgFBYkOvD-UD0UUS4tWn4WP5gq_CBVQ893YeeCZuswxOrtCc44hGqjOF23uiiVcWpZ6n2_0VKxAKT3iifJfrvih0DwQ6O0&isSdui=true))  
+→ Design an insurance-claims agent using RAG while controlling token cost. ([**https://lnkd.in/d9ukGNiJ**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9ukGNiJ&urlhash=Yvyn&mt=TEWSAFBy-WOgZi1e9B2ygb5W-0DjyvUvrkMFk3eXJI6GB3d3RGVAWhbkgYIv85yWo9TbWvkL90-M8BChpr-u7EG2oI1_c280vfXKzl3DI7pbfMIPue8iJ9kFxQKpxhtTGUuPFsLQAfPu9nFFQCVZFhhNRUXDnKrjyeJSVrql3E3mdDgKQLPNDcFwBokGV2k&isSdui=true))  
+→ Design a customer-service AI agent.  
+([**https://lnkd.in/d9ukGNiJ**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9ukGNiJ&urlhash=Yvyn&mt=VYV0i-n--EwhkgfhbGhT-mMFckNkbtN0vzDiG7KpN8fqkqYiBm2QX7AlLpi8bqUz-EdH7l_uMg_VLdV4gxjIhYKAYcMF_t-MKZ4E397wnQ1vsfoPIQZVBgjrf_jb230R7RFzIiByKBFr6hFqlf1Z-ywybzEHBUQdszUexXicl3jXM6FqOGK8RVpakn9ekso&isSdui=true))  
+  
+Evals  
+→ How would you build an eval set and decide whether a change is safe to ship? ([**https://lnkd.in/d-CxdyUR**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd-CxdyUR&urlhash=SbJK&mt=C8_l5zUJfrCsQZfNtp-R6Yr1oei6wbb19_wE_eFja_RlXHh27rNe-cYpm_iJVp8IdFEHPJLoDenA5lDjN2hq33B_O85TmL05EcuaJqoCGpvP9Z6sF2O1xQ4Szll8bxGuZ55ex3oR1efzvhVEzrrchTrHunaUJ6X2Bm_xglyB9j6ruZkLv3KCyrWW9gMLUGI&isSdui=true))  
+→ How would you evaluate an agent beyond checking its final answer? ([**https://lnkd.in/d-CxdyUR**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd-CxdyUR&urlhash=SbJK&mt=ohQJeD-Fm6sUiTq2-S9dpEttLoGpFmeYHbgHzMHOFgo1DifmGgJzGSihie8wR6oiQDE4Ri9gSqH9MUJbLwhdndSYOHrPSOFkTqK9Rtu9_Qc_Xn57pZsNGs0s73OXtBLPOVxQCg5yNC-0WEh5CvJPZ-FM99lsQIE5L9Zpsqivwt55z498GahstCixejYHvJE&isSdui=true))  
+  
+LLM System Design  
+→ Design an end-to-end batching system for LLM queries. ([**https://lnkd.in/d9ukGNiJ**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9ukGNiJ&urlhash=Yvyn&mt=BAB54WLuzjLM2X2ogdGdS5BKD2cuev0aBsLC2iF7xqQ0GpKmazSOXK8j_k32MyDQW-iD2y7kkt6aGSMhfYQ4LkxSdpNAbTnUScShAIwV8_d1EZhRvMfQR1YdUuQ6c8Of29qsN570TQ5XcqIbgYOf3loQI4vo3tiZsGeLWK_MELfymYqaJN4qUNjpFieHLbk&isSdui=true))  
+→ How would you reduce LLM latency and cost at scale? ([**https://lnkd.in/d__s7RAb**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd__s7RAb&urlhash=ZmL3&mt=_OPBk1sMiqKICIk7Y1wvlfD8UfiPUzTpJvqS4Tcl-uDQP9Fkjf612V0ZV2GonCrq8yMsn_yvHWT4CFs4LeZlxfpVVk6avoFkSLVQFr0g6e7b5y7YS7-bbrrdCYn-Abu8CUBnN-XnwnRQU-Ju2H1BfeVssXNxd6TZoQb1nFYBo9B-QEGfnlQ0KSaop-Kef_U&isSdui=true))  
+→ Design a file uploader for large multimodal files that feeds them into an AI chat application. ([**https://lnkd.in/d9ukGNiJ**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9ukGNiJ&urlhash=Yvyn&mt=HPj4cNK2g1zqDPeJCEfClyks1s8bDLtpPMEz5kEkb98V5oMxH7TuEqbIc0Q-HkoLXUKYcvwAYEsf38bIz_ItNFsgc_yeJu9-YYN1BIdtnTfDnqObFBmp2tcrgfcOCUk_1tQQnpxpbB2cVa2z245auaPW64bjGEJfd6Qc-92N1T_jKn5GnqguSGhm9uHQ3HQ&isSdui=true))  
+→ Design a real-time voice AI application.  
+([**https://lnkd.in/d9ukGNiJ**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9ukGNiJ&urlhash=Yvyn&mt=5cOOlg46tKtbF_Amq6JxAm_u6LyH0RKq8wFw8Xg4hF6cytbpP2Ej_CsY0Uyf0bji7DbTZNjOabWJSYe-aAlntEOTe1OBSlW2ctcxk3eUCL5ATwUGFUYxIRcxVxuaXPF2SHsMqRTn6n0Z3mRxAgAbbBeTXWyyKk1NLDo3jnPpLFOFmSt8MI0fNbU4cM0kTt4&isSdui=true))  
+  
+Production & Debugging  
+→ How would you integrate an LLM behind a reliable application contract? ([**https://lnkd.in/d-CxdyUR**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd-CxdyUR&urlhash=SbJK&mt=aEjFKL7DXXLeUP0K7AoiAHWP7jczkti96Rp2f8GDM1pwLZGzVc8TDGMIvrGN4J7YMxrA7kK4_vF-P0X8zYpFX7P4cC9owSosC416uZpaR2AiSjLgRPUZsKkdk6J_zViylVkfBGlidPPgCLatKM3xveRf8T1nMsxDRbB09dIk7zo_vPjHv1nTK-FwJW-tMLU&isSdui=true))  
+→ An agent loops forever on some inputs. Find the problem and fix it. ([**https://lnkd.in/di2emDTW**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fdi2emDTW&urlhash=K8K6&mt=xRfU3yu-5Og1L6WVTR2GAgzKWMVj3UkGh-hhgIOjMvWoz22M1zuVx6NlHZrGNHcp-Ax9Ga1pzAljbIhUB8PJsrvZeeVdosLZOH3NtXSSq4rbERRqnY_lMJqJBuBir89GROV0YqVu52x8AO48zwxsRzx3M3KlhRwzxXqO1of5naIZ5Ndepo3SJgwElYaWL5Y&isSdui=true))  
+→ A model gives confident but factually wrong answers in a high-risk workflow. What would you change?  
+([**https://lnkd.in/d9ukGNiJ**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd9ukGNiJ&urlhash=Yvyn&mt=2AVI66tYShwhbIXLDZrPinTHeGvdil4hfqd-2Oa3l_jEiCknt7u5DEiW8d3L2zfUUmOB7LDq_kKhmLkbsXLRV4E7dAbVxXjAKveeQEsbrGvB0wLbEyliAy-qRJOKGYoUWMzL-4x1FY1ELTzQIYX7eL0aLz1MhoajwKU5PAakegtvu-Nj37oRxdR9BPUFcfE&isSdui=true))  
+→ Walk through an AI system you shipped, its biggest production failure, and how you measured the fix.  
+([**https://lnkd.in/diqkiz9A**](https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fdiqkiz9A&urlhash=FiBy&mt=ItL71fDflGuyOfWVOCovel4cpgDgIYeFfhXBqhGX4Uj4lrMieT80watn8Dj6vWjiKaqFD4mkHN8pZeEcoNpoFmR6JKkEm8P8mt3hlxUYh5jYR7m0c9f29gB468F_qJVXyNOPZzNxaGaq2DiP44Zr1MIt4uwVfBAPZj61Yp4Ft18MqX9PyRjAcHShjz1O87Q&isSdui=true))

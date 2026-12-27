@@ -44,6 +44,38 @@
 *   **Question:** What limits are enforced on the size of the data *returned* by the MCP tools? If the AI agent issues a poorly optimized tool call (e.g., `get_all_logs(limit=10_000_000)`), how does the business-line server prevent crashing or blowing out the LLM's context window limits?
 *   **✅ Preferred Answer:** The MCP server strictly enforces hard pagination, maximum payload limits (e.g., 2MB max response size), and query timeouts. If a tool requests too much data, the server returns a graceful error (`413 Payload Too Large` or an MCP protocol equivalent) instructing the AI agent to refine its query with smaller limits.
 
+
+#### 3.6 token validation
+
+
+> **How does the `/mcp` endpoint validate incoming OAuth 2.0 / OIDC Bearer tokens (including signature, issuer, expiration, audience, and scopes), and how are failed authentication or authorization attempts handled and returned to the client?**
+>
+> *Specifically, please confirm:*
+> 1. Whether expired, malformed, or wrong-audience (`aud`) tokens are rejected with `HTTP 401 Unauthorized`.
+> 2. Whether valid tokens lacking required scopes or permissions (e.g., `mcp:tools`) are rejected with `HTTP 403 Forbidden`.
+> 3. Whether error responses omit stack traces, internal library details, or sensitive token-parsing diagnostics.
+
+---
+
+**Recommended Controls**
+
+1. **Strict JWT / Token Claim Validation**
+   * **Cryptographic Signature & Issuer (`iss`):** Validate token signatures against the trusted IdP’s JWKS endpoint (e.g., `https://login.signal-ai.com/auth/realms/signal`), explicitly allowlist expected signing algorithms (reject `alg: none` and unexpected symmetric/asymmetric algorithm swaps), and enforce an exact `iss` match.
+   * **Lifetime (`exp`, `nbf`):** Enforce strict expiration (`exp`) and not-before (`nbf`) checks with minimal bounded clock skew (e.g., $\le 60$ seconds).
+   * **Audience / Resource Binding (`aud`):** Enforce exact validation of the `aud` claim (per RFC 8707 resource indicators) so tokens minted for other APIs or clients cannot be replayed against `/mcp`.
+   * **Revocation / Introspection (where applicable):** Check token revocation or short access-token TTLs for high-sensitivity sessions.
+
+2. **Standards-Compliant Error Status Codes (RFC 6750 & RFC 9728)**
+   * **Authentication Failures (`401 Unauthorized`):** Return `401` for missing, expired, invalidly signed, or wrong-audience tokens, accompanied by a standard `WWW-Authenticate: Bearer` header (including `error="invalid_token"` where appropriate and the `resource_metadata` pointer for unauthenticated discovery).
+   * **Authorization Failures (`403 Forbidden`):** Return `403` when the token is valid and intended for `/mcp`, but lacks the required scope(s) or tenant/RBAC entitlement, with `WWW-Authenticate: Bearer error="insufficient_scope"` (avoid exposing unnecessary internal scope names if sensitive).
+
+3. **Sanitized Error Responses & Secure Logging**
+   * **No Information Leakage:** Return generic, standardized JSON error messages (e.g., `invalid_token`, `insufficient_scope`) without stack traces, raw exception strings, framework/library versions, or decoded token claims.
+   * **Server-Side Audit Logging:** Log full failure reasons (correlation ID, client ID, `sub`, failure category, source IP, timestamp) in centralized security logs—masking or omitting the raw Bearer token itself.
+
+4. **Automated Negative Testing**
+   * Include automated integration tests in CI/CD covering expired tokens, tampered signatures, `alg: none`, wrong `iss`, wrong `aud`, missing scopes, and cross-tenant tokens to verify exact `401`/`403` behavior and sanitized response bodies.
+
 ---
 
 ### **How to Frame This to the Engineering Team:**

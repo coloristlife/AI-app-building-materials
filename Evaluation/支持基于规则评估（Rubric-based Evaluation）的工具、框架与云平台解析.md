@@ -23,7 +23,7 @@ https://medium.com/@adnanmasood/rubric-based-evals-llm-as-a-judge-methodologies-
 	Promptfoo is stronger where CI/CD, weighted assertions, and adversarial security testing matter, because it lets teams combine deterministic metrics, model-graded rubric assertions, custom score rollups, and red-team configuration in one developer-native workflow.
 
 * **Inspect AI（英国人工智能安全研究所出品）**：更接近研究和公共安全工作。它将求解器（solvers）与评分器（scorers）分离，这对于能力和安全研究来说在概念上很清晰。它的评分器可以是启发式(heuristic)的、基于相似性的或基于模型的，这使得它更适合严谨的基准实现，而不是开箱即用的业务质量评分。
-	For evaluation frameworks closer to research and public-safety work, UK AI Safety Institute[[32]](https://aws.amazon.com/blogs/machine-learning/build-reliable-ai-agents-with-amazon-bedrock-agentcore-evaluations/)’s Inspect AI separates **solvers** from **scorers**, which is conceptually clean for capability and safety studies. Its scorers can be heuristic, similarity-based, or model-based, which makes it a better fit for rigorous benchmark implementation than for turnkey business-quality scoring. [[Solvers（求解器） 和 Scorers（评分器）]]
+	For evaluation frameworks closer to research and public-safety work, UK AI Safety Institute[[32 8.3 生产级知识图谱治理实战-图内数据血缘、本体即代码与自动化质量防线]](https://aws.amazon.com/blogs/machine-learning/build-reliable-ai-agents-with-amazon-bedrock-agentcore-evaluations/)’s Inspect AI separates **solvers** from **scorers**, which is conceptually clean for capability and safety studies. Its scorers can be heuristic, similarity-based, or model-based, which makes it a better fit for rigorous benchmark implementation than for turnkey business-quality scoring. [[Solvers（求解器） 和 Scorers（评分器）]]
 
 	https://aws.amazon.com/blogs/machine-learning/build-reliable-ai-agents-with-amazon-bedrock-agentcore-evaluations/
 	
@@ -44,7 +44,7 @@ https://developers.openai.com/api/docs/guides/evals
 
 
 * **EleutherAI 的 lm-evaluation-harness**：在结果基准测试、可复现性和基准测试广度方面仍然具有基础性地位，尤其是在学术任务和多语言排行榜工作中。它停止的地方正是规则评估开始的地方：它没有原生提供面向产品的评估平台现在所提供的那些规范化的基础设施，如分析规则、校准循环、人工审查队列或追踪级质量判断。
-EleutherAI[[36]](https://arxiv.org/pdf/2306.05685)’s lm-evaluation-harness remains foundational for outcome benchmarks, reproducibility, and benchmarking breadth, especially across academic tasks and multilingual leaderboard work. Where it stops is exactly where rubric evaluation starts: it does not natively provide the same opinionated infrastructure for analytic rubrics, calibration loops, human-review queues, or trace-level quality judgments that product-oriented eval platforms now provide.
+EleutherAI[[36 9.2 综合实战智能层开发-四大 Cypher 与 GDS 发现查询及 LangChain + Claude GraphRAG 助手]](https://arxiv.org/pdf/2306.05685)’s lm-evaluation-harness remains foundational for outcome benchmarks, reproducibility, and benchmarking breadth, especially across academic tasks and multilingual leaderboard work. Where it stops is exactly where rubric evaluation starts: it does not natively provide the same opinionated infrastructure for analytic rubrics, calibration loops, human-review queues, or trace-level quality judgments that product-oriented eval platforms now provide.
 
 **"opinionated infrastructure"（有强倾向性/有主见的底层架构）**：  
 在技术语境中，“opinionated”指框架自带一套强烈的主张和设计哲学（即“逼着”你按照它的规范来做产品）。这里指产品级平台为业务落地提供了一整套“开箱即用”的整套设施
